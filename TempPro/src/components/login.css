@@ -1,0 +1,38 @@
+.login-container {
+  width: 280px;
+  margin: 100px auto;
+  padding: 20px;
+  border: 1px solid white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 10px;
+  background: white;
+  border: none;
+  color: black;
+}
+
+button {
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width: 70px;
+  margin-top: 15px;
+}
+
+a {
+  color: yellow;
+  text-decoration: none;
+  cursor: pointer;
+}
+h2 {
+   font-weight: bolder; 
+}

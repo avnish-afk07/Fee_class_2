@@ -1,0 +1,39 @@
+.signup-container {
+  width: 280px;
+  margin: 100px auto;
+  padding: 20px;
+  border: 1px solid white;
+}
+
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.signup-container input {
+  padding: 10px;
+  background: white;
+  border: none;
+  color: black;
+}
+
+.signup-container button {
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width: 70px;
+  margin-top: 15px;
+}
+
+.signup-container a {
+  color: yellow;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.signup-container h2 {
+  font-weight: bolder;
+}

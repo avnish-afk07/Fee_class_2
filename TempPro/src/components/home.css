@@ -1,0 +1,27 @@
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 25px;
+  border-bottom: 1px solid white;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  color: yellow;
+  text-decoration: none;
+}
+
+.profile {
+  position: absolute;
+  right: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
