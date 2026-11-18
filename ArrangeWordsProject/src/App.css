@@ -1,0 +1,151 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0d12;
+  color: #eeeeee;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 65px 20px 45px;
+  border-bottom: 1px solid #252a35;
+}
+
+.eyebrow {
+  color: #6c9cff;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  color: #999eaa;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 45px 22px;
+}
+
+h2 {
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.word-section {
+  margin-bottom: 55px;
+}
+
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.word-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px;
+  background: #151922;
+  border: 1px solid #252c39;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.word-card:hover {
+  border-color: #6c9cff;
+  transform: translateY(-2px);
+}
+
+.number {
+  color: #6c9cff;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.details-section {
+  margin-top: 20px;
+}
+
+.detail-card {
+  background: #151922;
+  border: 1px solid #252c39;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 18px;
+}
+
+.detail-number {
+  color: #6c9cff;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.detail-card h3 {
+  font-size: 21px;
+  margin: 13px 0;
+}
+
+.detail-card p {
+  color: #b5bac5;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.summary {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #303746;
+  color: #8eafff;
+  font-size: 14px;
+}
+
+.summary strong {
+  color: #eeeeee;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #777e8d;
+  border-top: 1px solid #252a35;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 45px 18px 35px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .word-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-card {
+    padding: 20px;
+  }
+}

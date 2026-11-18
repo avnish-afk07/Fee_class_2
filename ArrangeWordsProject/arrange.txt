@@ -1,0 +1,48 @@
+Arrange the following words based on their importance:
+Js, props, web application, forms, router, component, onSubmit, multipage, react, Zustand/redux, UX, map, filter, onClick, state, buttons, links, validation, css, function, global state, nested routes.
+
+1. Web Application
+2. React
+3. JS
+4. Component
+5. Function
+6. State
+7. Props
+8. CSS
+9. UX
+10. Forms
+11. Validation
+12. onSubmit
+13. onClick
+14. Buttons
+15. Links
+16. Router
+17. Multipage
+18. Nested Routes
+19. Map
+20. Filter
+21. Global State
+22. Zustand/Redux 
+
+Ordering
+The order of topics has been chosen by considering the importance of each topic in building a React web application. In addition to this, it was considered how often these topics may be used, dependent on other topics and how much they contribute to forming a complete web application.
+
+Web Application
+A Web Application is a type of website where interactivity can be added, through forms, buttons, login systems and data. In this topic, front end design, functionality and interaction has been combined to create a complete application.
+Summary: Design, Functionality, Interactivity
+
+React
+A JS library, React can be used to create an interface in a web application. Components can be created with React meaning that sections of the page can be easily updated. React is very important in allowing easy creation of complex, interactive web applications.
+Summary: UI, Components, Reusability
+
+JavaScript (JS)
+JS is a programming language. This allows interactive and dynamic elements to be included within web pages. JS can be used in managing events, data, calculations and logic in an application. As React uses JS to manage function and control in web applications, this topic is very important.
+Summary: Logic, Events, Interactivity
+
+Component
+In React, components are individual components which can be repeated in applications. These can be navigation bars, buttons, forms and footers. If an application is split into components, it will be easier to understand what is going on in the code, maintainable, repeatable and easier to debug.
+Summary: Reusable, Independent, Organized
+
+Function
+Within JS, functions allow specific tasks to take place. Functional components in React allow management of UI and logic within functions. Using functions can reduce repeating code meaning applications are easier to manage.
+Summary: Reusable Code, Specific Tasks
