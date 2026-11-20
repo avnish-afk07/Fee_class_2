@@ -34,7 +34,7 @@ function ProductDetails({ id, onBack }) {
           <p>{product.description}</p>
           <p>Brand: {product.brand || "N/A"}</p>
           <p>Category: {product.category}</p>
-          <p>Price: ₹{product.price}</p>
+          <p>Price: ${product.price}</p>
           <p>Rating: ⭐ {product.rating}</p>
           <p>Stock: {product.stock}</p>
           <button onClick={() => addToCart(product)}>Add to Cart</button>

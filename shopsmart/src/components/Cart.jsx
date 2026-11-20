@@ -15,19 +15,19 @@ function Cart({ onBack }) {
           <img src={item.thumbnail} alt={item.title} />
           <div className="cart-info">
             <h4>{item.title}</h4>
-            <p>₹{item.price}</p>
+            <p>${item.price}</p>
           </div>
           <div className="quantity">
             <button onClick={() => decrease(item.id)}>-</button>
             <span>{item.quantity}</span>
             <button onClick={() => increase(item.id)}>+</button>
           </div>
-          <p>₹{(item.price * item.quantity).toFixed(2)}</p>
+          <p>${(item.price * item.quantity).toFixed(2)}</p>
           <button onClick={() => removeItem(item.id)}>Remove</button>
         </div>
       ))}
 
-      {items.length > 0 && <h3 className="total">Total: ₹{total.toFixed(2)}</h3>}
+      {items.length > 0 && <h3 className="total">Total: ${total.toFixed(2)}</h3>}
     </div>
   );
 }
