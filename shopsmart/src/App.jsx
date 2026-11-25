@@ -1,10 +1,13 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, lazy, Suspense } from "react";
 import { useCart } from "./context/CartContext";
 import useDebounce from "./hooks/useDebounce";
 import ProductCard from "./components/ProductCard";
-import ProductDetails from "./components/ProductDetails";
-import Cart from "./components/Cart";
 import "./App.css";
+
+// Lazy-loaded components: each is split into its own chunk and
+// only downloaded the first time it is actually rendered.
+const ProductDetails = lazy(() => import("./components/ProductDetails"));
+const Cart = lazy(() => import("./components/Cart"));
 
 const LIMIT = 10;
 
@@ -102,9 +105,17 @@ function App() {
   let content;
 
   if (showCart) {
-    content = <Cart onBack={() => setShowCart(false)} />;
+    content = (
+      <Suspense fallback={<p className="message">Loading cart...</p>}>
+        <Cart onBack={() => setShowCart(false)} />
+      </Suspense>
+    );
   } else if (selectedId) {
-    content = <ProductDetails id={selectedId} onBack={() => setSelectedId(null)} />;
+    content = (
+      <Suspense fallback={<p className="message">Loading product...</p>}>
+        <ProductDetails id={selectedId} onBack={() => setSelectedId(null)} />
+      </Suspense>
+    );
   } else {
     content = (
       <>
