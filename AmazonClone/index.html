@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon.in - Home Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <a class="logo" href="#" aria-label="Amazon home">amazon<span>.in</span></a>
+      <div class="delivery"><small>Delivering to</small><strong>India</strong></div>
+      <form class="search" id="searchForm">
+        <select aria-label="Search category"><option>All</option><option>Electronics</option><option>Fashion</option><option>Home</option></select>
+        <input id="searchInput" type="search" placeholder="Search Amazon.in" aria-label="Search Amazon">
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+      <div class="header-link"><small>Hello, sign in</small><strong>Account & Lists</strong></div>
+      <div class="header-link returns"><small>Returns</small><strong>& Orders</strong></div>
+      <button class="cart" id="cartButton">🛒 <b>Cart</b><span id="cartCount">0</span></button>
+    </div>
+    <nav class="subnav">
+      <a href="#">☰ All</a><a href="#">Fresh</a><a href="#">MX Player</a><a href="#">Sell</a>
+      <a href="#">Bestsellers</a><a href="#">Mobiles</a><a href="#">Today's Deals</a>
+      <a href="#">Customer Service</a><a href="#">Fashion</a><a href="#">Electronics</a>
+      <a href="#">Home & Kitchen</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Promotional banner">
+      <button class="slide-arrow left" id="prevSlide" aria-label="Previous banner">‹</button>
+      <div class="hero-copy">
+        <p class="eyebrow">GREAT DEALS. EVERY DAY.</p>
+        <h1 id="heroTitle">Upgrade your everyday</h1>
+        <p id="heroSubtitle">Discover deals on electronics, home essentials and more.</p>
+        <a href="#shopping" class="hero-cta">Explore deals</a>
+      </div>
+      <button class="slide-arrow right" id="nextSlide" aria-label="Next banner">›</button>
+      <div class="slide-dots" id="slideDots"></div>
+    </section>
+
+    <div class="notice">You are viewing a front-end Amazon-inspired homepage demo. Product links and checkout are not connected.</div>
+
+    <section class="category-grid" id="shopping">
+      <article class="category-card">
+        <h2>Revamp your home in style</h2>
+        <div class="mini-grid">
+          <a href="#"><div class="visual room">🛋️</div><span>Cushion covers</span></a>
+          <a href="#"><div class="visual lamp">💡</div><span>Lighting</span></a>
+          <a href="#"><div class="visual decor">🪴</div><span>Home decor</span></a>
+          <a href="#"><div class="visual storage">🧺</div><span>Storage</span></a>
+        </div>
+        <a class="card-link" href="#">Explore all</a>
+      </article>
+      <article class="category-card">
+        <h2>Up to 60% off | Electronics</h2>
+        <div class="feature-visual electronics">🎧</div>
+        <p class="feature-caption">Headphones, accessories & more</p>
+        <a class="card-link" href="#">See all offers</a>
+      </article>
+      <article class="category-card">
+        <h2>Appliances for your home</h2>
+        <div class="mini-grid">
+          <a href="#"><div class="visual appliance">🧊</div><span>Refrigerators</span></a>
+          <a href="#"><div class="visual appliance">🧺</div><span>Washing machines</span></a>
+          <a href="#"><div class="visual appliance">❄️</div><span>Air conditioners</span></a>
+          <a href="#"><div class="visual appliance">🍳</div><span>Kitchen appliances</span></a>
+        </div>
+        <a class="card-link" href="#">Shop now</a>
+      </article>
+      <article class="category-card">
+        <h2>Starting ₹199 | Daily essentials</h2>
+        <div class="feature-visual essentials">🧴</div>
+        <p class="feature-caption">Everyday items at great prices</p>
+        <a class="card-link" href="#">Discover more</a>
+      </article>
+    </section>
+
+    <section class="deal-strip">
+      <div class="section-heading"><h2>Today's deals</h2><a href="#">See all deals</a></div>
+      <div class="products">
+        <article class="product"><div class="product-art phone">📱</div><span class="discount">Up to 35% off</span><h3>Smartphones & accessories</h3><p>Deals on popular picks</p><button class="add-button">Add to cart</button></article>
+        <article class="product"><div class="product-art watch">⌚</div><span class="discount">Up to 50% off</span><h3>Smart watches</h3><p>Stay connected in style</p><button class="add-button">Add to cart</button></article>
+        <article class="product"><div class="product-art laptop">💻</div><span class="discount">Up to 40% off</span><h3>Laptops & computers</h3><p>Work, study and play</p><button class="add-button">Add to cart</button></article>
+        <article class="product"><div class="product-art shoes">👟</div><span class="discount">Up to 60% off</span><h3>Footwear</h3><p>Find your everyday pair</p><button class="add-button">Add to cart</button></article>
+        <article class="product"><div class="product-art speaker">🔊</div><span class="discount">Up to 45% off</span><h3>Speakers & audio</h3><p>Bring music to life</p><button class="add-button">Add to cart</button></article>
+      </div>
+    </section>
+
+    <section class="category-grid lower-grid">
+      <article class="category-card promo-card"><h2>Style your season</h2><div class="feature-visual fashion">🧥</div><p class="feature-caption">Fashion picks for everyone</p><a class="card-link" href="#">Explore fashion</a></article>
+      <article class="category-card promo-card"><h2>Make your home smarter</h2><div class="feature-visual smart">🏠</div><p class="feature-caption">Smart devices and accessories</p><a class="card-link" href="#">Shop smart home</a></article>
+      <article class="category-card promo-card"><h2>Books to fall in love with</h2><div class="feature-visual books">📚</div><p class="feature-caption">Bestsellers and new arrivals</p><a class="card-link" href="#">Browse books</a></article>
+      <article class="category-card promo-card"><h2>Fitness & outdoor</h2><div class="feature-visual fitness">🏸</div><p class="feature-caption">Gear up and get moving</p><a class="card-link" href="#">Shop now</a></article>
+    </section>
+  </main>
+
+  <footer>
+    <a class="back-top" href="#">Back to top</a>
+    <div class="footer-main"><div><h3>Get to Know Us</h3><a href="#">About Amazon</a><a href="#">Careers</a><a href="#">Press Releases</a></div><div><h3>Connect with Us</h3><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">Twitter</a></div><div><h3>Make Money with Us</h3><a href="#">Sell on Amazon</a><a href="#">Advertise Your Products</a><a href="#">Become an Affiliate</a></div><div><h3>Let Us Help You</h3><a href="#">Your Account</a><a href="#">Returns Centre</a><a href="#">Help</a></div></div>
+    <div class="footer-bottom">amazon.in <span>Demo homepage project · HTML, CSS & JavaScript</span></div>
+  </footer>
+</body>
+</html>
